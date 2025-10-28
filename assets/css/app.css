@@ -1,0 +1,337 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h2, h3 {
+    color: #001F3F;
+}
+
+header h3 {
+  color: #EAD8B1; 
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #001F3F;
+  color: #EAD8B1;
+  width: 100%;
+  max-width: none;
+  padding-block: 1rem;
+  margin-inline: 0;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  position: sticky;    
+  top: 0;
+  left: 0;
+  z-index: 1000; 
+}
+
+header .nav-list ul {
+  padding-left: 0;
+
+  display: flex;
+  justify-content: center;
+  gap: 2rem 1rem;
+}
+
+header .nav-list li {
+  list-style-type: none;
+}
+
+header .nav-list li a {
+  padding: 0.3rem 1rem;
+  border-radius: 999px;
+
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #EAD8B1;
+
+  transition: all 0.2s ease-in-out;
+}
+
+header .nav-list li:hover a {
+  background-color: #EAD8B1;
+  color: #001F3F;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 2rem 1rem;
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem; 
+}
+
+main .content {
+  flex: 3; 
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+main .content .beranda { 
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+}
+
+main .content .beranda .content-description {
+  flex: 1;
+  margin-right: 4rem;
+}
+
+main .content .beranda .content-description .name {
+  margin-block: 1rem;
+  font-size: 3rem;   
+}
+
+main .content .beranda .content-description .job {
+  margin-block: 1rem;
+
+  font-size: 1.8rem;
+}
+
+main .content .beranda .content-description p {
+  font-size: 0.8rem;
+  line-height: 1.3rem;
+}
+
+main .content .beranda .content-description .button {
+  padding: 0.8rem 2.5rem;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  margin-block-start: 1rem;
+
+  background-color: #001F3F;
+
+  font-family: 'Quicksand', sans-serif;
+  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #EAD8B1;
+
+  display: inline-block;      
+  margin-top: 1rem;           
+  margin-bottom: 1rem;       
+  text-decoration: none;   
+
+  cursor: pointer;
+  transition: all 0.15s ease-in;
+}
+
+main .content .beranda .content-description .button:hover {
+  border: 3px solid #001F3F;
+  background-color: transparent;
+
+  color: #001F3F;
+}
+
+main .content .beranda .profile {
+  flex: 1;
+
+  display: flex;
+}
+
+main .content .beranda .profile img {
+  width: 300px;
+  min-width: 250px;
+  margin: auto;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+
+  padding: 20px;
+  scroll-margin-top: 120px;
+
+  max-width: 1200px;    
+  margin: 0 auto;
+}
+
+main .content .card img {
+  display: block;       
+  max-width: 100%;      
+  height: auto;         
+  margin: 0 auto;       
+  border-radius: 8px;   
+}
+
+main .biodata {
+  text-align: center;        
+  background-color: transparent;
+  padding: 0;
+}
+
+main .biodata header h2 {
+  margin-bottom: 1rem;
+  color: #001F3F;
+}
+
+main .biodata header img {
+  width: 200px;
+}
+
+main .biodata table {
+  margin: 0 auto;            
+  text-align: left;             
+}
+
+main .biodata th, main .biodata td {
+  padding: 5px 10px;
+}
+
+main aside {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+main .biodata header {
+  text-align: center;
+}
+
+main .biodata img {
+  width: 200px;
+}
+
+.biodata.card {
+  max-width: 400px;         
+  width: 100%;               
+  padding: 20px;            
+  margin: 10px;              
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 12px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.biodata.card img {
+  width: 150px;              
+  border-radius: 50%;
+  margin-bottom: 15px;       
+}
+
+.biodata.card section {
+  width: 100%;
+  overflow-x: auto; 
+}
+
+.biodata.card table {
+  width: 100%;           
+  min-width: 300px;    
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.biodata.card th,
+.biodata.card td {
+  padding: 4px 8px;
+  text-align: left;
+  white-space: nowrap;  
+}
+
+footer {
+  padding: 20px;
+  color: #EAD8B1;
+  background-color: #001F3F;
+  text-align: center;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 1200px) {
+    main {
+        flex-flow: column nowrap;
+    }
+    main aside {
+        align-self: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav ul {
+        justify-content: center;
+    }
+    main .content {
+        align-self: stretch;
+    }
+    main aside {
+        align-self: stretch;
+    }
+    header {
+        flex-direction: column;      
+        justify-content: center;     
+        align-items: center;         
+        gap: 0.5rem;                 
+    } 
+    header .navbar-container {
+        margin-bottom: 0.5rem;       
+        text-align: center;
+    }
+    header .nav-list ul {
+        flex-wrap: wrap;
+        justify-content: center;    
+        gap: 0.5rem;
+    }
+    main {
+        padding: 1rem 3rem;
+    }
+    main .content {
+        display: flex;           
+        flex-direction: column;  
+    }
+    main .content .beranda {
+        flex-direction: column; 
+        gap: 1.5rem;
+    }
+    main .content .beranda .content-description {
+        max-width: 90%;        
+    }
+    main .content .content-description .name {
+        font-size: 3rem;
+    }
+    main .content .content-description .job {
+        font-size: 2rem;
+    }
+    main .content .content-description p {
+        font-size: 1rem;
+    }
+        .biodata.card {
+        padding: 15px;
+        margin: 10px auto;
+        width: 90%;       
+    }
+    .biodata.card table {
+        font-size: 0.85rem;
+    }
+    .biodata.card th,
+    .biodata.card td {
+        padding: 3px 6px;
+    }
+}
